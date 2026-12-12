@@ -48,12 +48,12 @@ Total: **6,344** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 1 | 7 | 4 | 0 | 1 | 23 |
-| 360d | 2025-12-16 | 2 | 11 | 7 | 3 | 2 | 28 |
-| last720d | 2024-12-21 | 11 | 87 | 15 | 32 | 8 | 259 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 1 | 7 | 4 | 0 | 1 | 23 |
+| 360d | 2025-12-17 | 1 | 11 | 7 | 3 | 2 | 28 |
+| last720d | 2024-12-22 | 11 | 87 | 15 | 32 | 8 | 257 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for heretek lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:43:45Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:32:24Z._
