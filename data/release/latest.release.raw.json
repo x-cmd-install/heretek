@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2276405,
       "digest": "sha256:e4e9723a3661ea1f591972281c147fdb59575e34b492480cf2eb538c1db53282",
-      "download_count": 9,
+      "download_count": 16,
       "created_at": "2026-12-28T17:50:46Z",
       "updated_at": "2026-12-28T17:50:46Z",
       "browser_download_url": "https://github.com/wcampbell0x2a/heretek/releases/download/v0.9.1/heretek-v0.9.1-x86_64-unknown-linux-musl.tar.gz"
